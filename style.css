@@ -1,0 +1,38 @@
+/* ページ全体の見た目 */
+body {
+  font-family: sans-serif;
+  background-color: #f0f8ff;
+}
+
+/* 見出しの文字色 */
+h2 {
+  color: blue;
+}
+
+/* id="data-tb" の部分を指定 */
+#data-tb {
+  background-color: white;
+  border: 2px solid steelblue;
+  padding: 10px;
+  width: 300px;
+}
+
+/* 表の見た目 */
+#data-tb table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#data-tb th,
+#data-tb td {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+/* class="mylist" のリストを指定 */
+.mylist {
+  background-color: #e0f0ff;
+  color: darkblue;
+  padding: 20px 35px;
+  width: 260px;
+}
