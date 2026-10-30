@@ -1,0 +1,31 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Hirado</title>
+  <!-- CSSファイルを読み込む -->
+  <link rel="stylesheet" href="style.css">
+  <!-- JavaScriptファイルを読み込む -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h2>平戸観光</h2>
+  <p>詳細内容は<a href="xxx.html">ここ</a>を参照。</p>
+  <p><img src="hirado.jpg" width="300"></p>
+  <!-- id：この表の囲み部分を識別する名前 -->
+  <div id="data-tb">
+    <table>
+      <tr><th>月</th><th>気温(高/低)</th><th>降雨日数</th></tr>
+      <tr><td>9月</td><td>26°/21°</td><td>9</td></tr>
+      <tr><td>10月</td><td>22°/16°</td><td>6</td></tr>
+    </table>
+  </div>
+  <h3>観光スポット</h3>
+  <!-- class：同じ種類の要素に共通の名前を付ける -->
+  <ul class="mylist">
+    <li>平戸ザビエル記念教会</li>
+    <li>平戸大橋</li>
+  </ul>
+  <button onclick="showMessage()">観光情報を確認</button>
+  <p id="result"></p>
+</body>
+</html>
